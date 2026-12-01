@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background rounded square -->
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+
+  <!-- Stacked llamas (back to front, like stacked papers) -->
+  <!-- Each llama is offset up-left, lighter opacity in back -->
+
+  <!-- Llama 3 (backmost, highest + leftmost) -->
+  <g transform="translate(370, 310) scale(2.4)" fill="#c4563a" opacity="0.3">
+    <ellipse cx="0" cy="30" rx="55" ry="38"/>
+    <path d="M-15,0 Q-20,-55 -10,-95 Q-5,-105 5,-95 Q15,-55 10,0 Z"/>
+    <ellipse cx="-2" cy="-100" rx="17" ry="14"/>
+    <path d="M-13,-110 Q-19,-133 -9,-128 Q-4,-124 -7,-110 Z"/>
+    <path d="M7,-110 Q13,-133 3,-128 Q-2,-124 1,-110 Z"/>
+    <rect x="-35" y="58" width="12" height="42" rx="5"/>
+    <rect x="-15" y="58" width="12" height="42" rx="5"/>
+    <rect x="10" y="58" width="12" height="42" rx="5"/>
+    <rect x="30" y="58" width="12" height="42" rx="5"/>
+    <path d="M50,18 Q68,4 58,-10" stroke="#c4563a" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Llama 2 (middle) -->
+  <g transform="translate(440, 370) scale(2.4)" fill="#d06848" opacity="0.55">
+    <ellipse cx="0" cy="30" rx="55" ry="38"/>
+    <path d="M-15,0 Q-20,-55 -10,-95 Q-5,-105 5,-95 Q15,-55 10,0 Z"/>
+    <ellipse cx="-2" cy="-100" rx="17" ry="14"/>
+    <path d="M-13,-110 Q-19,-133 -9,-128 Q-4,-124 -7,-110 Z"/>
+    <path d="M7,-110 Q13,-133 3,-128 Q-2,-124 1,-110 Z"/>
+    <!-- Claude eye on the side of the head -->
+    <circle cx="-9" cy="-102" r="3" fill="#1a1a2e"/>
+    <rect x="-35" y="58" width="12" height="42" rx="5"/>
+    <rect x="-15" y="58" width="12" height="42" rx="5"/>
+    <rect x="10" y="58" width="12" height="42" rx="5"/>
+    <rect x="30" y="58" width="12" height="42" rx="5"/>
+    <path d="M50,18 Q68,4 58,-10" stroke="#d06848" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Llama 1 (front, fully visible) -->
+  <g transform="translate(510, 430) scale(2.4)" fill="#da7756">
+    <ellipse cx="0" cy="30" rx="55" ry="38"/>
+    <path d="M-15,0 Q-20,-55 -10,-95 Q-5,-105 5,-95 Q15,-55 10,0 Z"/>
+    <ellipse cx="-2" cy="-100" rx="17" ry="14"/>
+    <path d="M-13,-110 Q-19,-133 -9,-128 Q-4,-124 -7,-110 Z"/>
+    <path d="M7,-110 Q13,-133 3,-128 Q-2,-124 1,-110 Z"/>
+    <!-- Claude eye -->
+    <circle cx="-9" cy="-102" r="3.5" fill="#1a1a2e"/>
+    <!-- Subtle smile/mouth -->
+    <path d="M-14,-95 Q-10,-91 -5,-93" stroke="#1a1a2e" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <rect x="-35" y="58" width="12" height="42" rx="5"/>
+    <rect x="-15" y="58" width="12" height="42" rx="5"/>
+    <rect x="10" y="58" width="12" height="42" rx="5"/>
+    <rect x="30" y="58" width="12" height="42" rx="5"/>
+    <path d="M50,18 Q68,4 58,-10" stroke="#da7756" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Subtle stack shadow lines at bottom to reinforce "stacked" feel -->
+  <line x1="280" y1="870" x2="744" y2="870" stroke="#da7756" stroke-width="2" opacity="0.15" stroke-linecap="round"/>
+  <line x1="310" y1="885" x2="714" y2="885" stroke="#da7756" stroke-width="2" opacity="0.1" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,27 @@
+appId: com.elistewart.agent-space-3
+productName: Agent Space 3
+directories:
+  buildResources: build
+files:
+  - '!**/.vscode/*'
+  - '!src/*'
+  - '!e2e/*'
+  - '!electron.vite.config.{js,ts,mjs,cjs}'
+  - '!{.eslintcache,eslint.config.mjs,.prettierignore,.prettierrc.yaml,dev-app-update.yml,CHANGELOG.md,README.md}'
+  - '!{.env,.env.*,.npmrc,pnpm-lock.yaml}'
+  - '!{tsconfig.json,tsconfig.node.json,tsconfig.web.json}'
+asarUnpack:
+  - resources/**
+  - '**/node_modules/node-pty/**'
+  - '**/node_modules/better-sqlite3/**'
+mac:
+  target:
+    - target: dmg
+      arch: [arm64]
+  entitlementsInherit: build/entitlements.mac.plist
+  notarize: false
+  identity: null
+afterPack: './scripts/resign.js'
+dmg:
+  artifactName: Agent-Space-3-${version}.${ext}
+npmRebuild: true
